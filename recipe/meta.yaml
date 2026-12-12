@@ -3,7 +3,7 @@
 
 package:
   name: r-osqp
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 8c0534a4b4944acd5398e9c3e61dd161586e9f05f4ac4a45e57cfe5f03a548c8
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
